@@ -1,1 +1,3 @@
-# I_to_P_sel_loop_01_v01.ipynb
+counting patients by BMI category
+to know the number of patients that are
+underweight, healthy, obese and severly obese 
